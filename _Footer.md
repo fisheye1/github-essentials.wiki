@@ -1,0 +1,1 @@
+[packt.com](https://www.packtpub.com) - [github-essentials](https://github.com/nocane/github-essentials)
