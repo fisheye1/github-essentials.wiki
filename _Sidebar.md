@@ -1,5 +1,5 @@
 I am a sidebar!
 
-*[[Installation]]
-  *[[Installation#contribute]]
-*[link to repository](https://github.com/nocane/github-essentials)
+* [[Installation]]
+  * [[Installation#contribute]]
+* [link to repository](https://github.com/nocane/github-essentials)
